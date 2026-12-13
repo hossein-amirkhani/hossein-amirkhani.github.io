@@ -7,26 +7,39 @@ redirect_from:
   - /ai-slide-decks
   - /ai-slide-decks.html
 slide_decks:
-  - file: /slides/LLM01_Prompt_Injection.pdf
-    title: "LLM01: Prompt Injection"
-  - file: /slides/LLM02_Sensitive_Info_Disclosure.pdf
-    title: "LLM02: Sensitive Info Disclosure"
-  - file: /slides/LLM03_Excessive_Agency.pdf
-    title: "LLM03: Excessive Agency"
-  - file: /slides/LLM04_Supply_Chain.pdf
-    title: "LLM04: Supply Chain"
-  - file: /slides/LLM06_Unbounded_Consumption.pdf
-    title: "LLM06: Unbounded Consumption"
-  - file: /slides/LLM08_Hidden_Context_Exposure.pdf
-    title: "LLM08: Hidden Context Exposure"
+  - file: /slides/Two_Frontiers_of_Intelligence.pdf
+    title: "The Two Frontiers of Intelligence"
+    date: "Dec 12, 2026"
   - file: /slides/LLM10_Improper_Output_Handling.pdf
     title: "LLM10: Improper Output Handling"
-  - file: /slides/Agent_Frameworks.pdf
-    title: "Agent Frameworks"
-  - file: /slides/MCP_Basics.pdf
-    title: "MCP Basics"
+    date: "Oct 4, 2026"
+  - file: /slides/LLM06_Unbounded_Consumption.pdf
+    title: "LLM06: Unbounded Consumption"
+    date: "Oct 3, 2026"
+  - file: /slides/LLM08_Hidden_Context_Exposure.pdf
+    title: "LLM08: Hidden Context Exposure"
+    date: "Sep 27, 2026"
+  - file: /slides/LLM03_Excessive_Agency.pdf
+    title: "LLM03: Excessive Agency"
+    date: "Sep 20, 2026"
+  - file: /slides/LLM04_Supply_Chain.pdf
+    title: "LLM04: Supply Chain"
+    date: "Sep 20, 2026"
+  - file: /slides/LLM02_Sensitive_Info_Disclosure.pdf
+    title: "LLM02: Sensitive Info Disclosure"
+    date: "Sep 7, 2026"
   - file: /slides/agent_runtime_infra.pdf
     title: "Agent Runtime Infrastructure"
+    date: "Sep 3, 2026"
+  - file: /slides/MCP_Basics.pdf
+    title: "MCP Basics"
+    date: "Aug 16, 2026"
+  - file: /slides/LLM01_Prompt_Injection.pdf
+    title: "LLM01: Prompt Injection"
+    date: "Aug 14, 2026"
+  - file: /slides/Agent_Frameworks.pdf
+    title: "Agent Frameworks"
+    date: "Aug 14, 2026"
 ---
 
 <!--
@@ -38,12 +51,10 @@ slide_decks:
      slide_decks:
        - file: /slides/My_New_Deck.pdf
          title: "My New Deck"
+         date: "Jan 1, 2027"
 
      file is the FULL site-relative path (starting with /slides/...).
-     Order in the list = order shown on the page. Decks are grouped by
-     topic (currently: LLM security / OWASP Top 10, then agentic AI &
-     infrastructure); within a group, LLM Top-10 entries are numeric,
-     others are roughly conceptual order. Reorder as new topics emerge.
+     Order in the list = order shown on the page. Newest deck first.
 -->
 
 <style>
@@ -79,6 +90,12 @@ slide_decks:
   color: #3f4147;
 }
 
+.mpk-decks__date {
+  color: #8a8f98;
+  font-size: 0.85em;
+  white-space: nowrap;
+}
+
 .mpk-decks__arrow {
   color: #52adc8;
   font-size: 1.1em;
@@ -91,6 +108,7 @@ These are decks I've put together (with Claude doing the heavy lifting) on some 
   {% for deck in page.slide_decks %}
   <a class="mpk-decks__item" href="{{ deck.file | relative_url }}" target="_blank" rel="noopener">
     <span class="mpk-decks__title">{{ deck.title }}</span>
+    <span class="mpk-decks__date">{{ deck.date }}</span>
     <span class="mpk-decks__arrow">&rarr;</span>
   </a>
   {% endfor %}
